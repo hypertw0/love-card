@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>За теб ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="cardScene" class="scene">
+    <div class="card" id="card" role="button" tabindex="0" aria-label="Отвори картичката">
+      <div class="inside"></div>
+      <div class="cover">
+        <div class="face front">
+          <span class="deco">♥ ♡ ♥</span>
+          <h1>Беше уникална година с тебе, сега отвори картичка</h1>
+          <span class="hint">‹‹ плъзни, за да отвориш</span>
+        </div>
+        <div class="face back"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="noteScene" class="scene" hidden>
+    <button class="note" id="note">
+      <i class="flap top paper"></i>
+      <span class="paper">Сега разгъни, за да видим всички наши месеци</span>
+      <i class="flap bottom paper"></i>
+    </button>
+  </section>
+
+  <section id="storyScene" class="scene" hidden>
+    <div class="progress" id="progress"></div>
+    <div class="book" id="book"><article class="page paper" id="page"></article></div>
+    <nav>
+      <button id="prev">‹ Назад</button>
+      <button id="next">Напред ›</button>
+    </nav>
+  </section>
+
+  <section id="heartScene" class="scene" hidden>
+    <div class="heart" id="heart">
+      <div class="shape paper" id="shape"></div>
+      <p id="wish">Готов съм с тебе за 2027, да бъдем по щастливи от всякога и готови за следващи спорове и любовни моменти. Обичам те❤️</p>
+    </div>
+    <button id="again" class="ghost">Отначало</button>
+  </section>
+</main>
+<div class="floaters" id="floaters" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
